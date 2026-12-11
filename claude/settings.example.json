@@ -1,0 +1,283 @@
+{
+  // ── Model & appearance ────────────────────────────────────────────────
+
+  // Overrides the default model Claude Code uses.
+  "model": "fable",
+  // Color theme for the UI.
+  "theme": "dark",
+  // Key binding mode for the prompt input ("normal" or "vim").
+  "editorMode": "normal",
+  // Output style applied to Claude's responses.
+  "outputStyle": "default",
+  // Transcript view mode on startup ("default", "verbose" or "focus").
+  "viewMode": "default",
+  // Shows full tool output instead of truncated summaries.
+  "verbose": false,
+  // Clock format for times shown in the UI ("auto" follows the locale).
+  "timeFormat": "auto",
+  // Which OS notification channel Claude Code uses to notify you.
+  "preferredNotifChannel": "auto",
+  // Reduces or disables animations such as the spinner shimmer and flash effects.
+  "prefersReducedMotion": false,
+  // Renders screen-reader friendly output with flat text and no decorative borders.
+  "axScreenReader": false,
+  // Turns off syntax highlighting in diffs.
+  "syntaxHighlightingDisabled": false,
+  // Shows tips next to the spinner while Claude works.
+  "spinnerTipsEnabled": true,
+  // Adds your own tips to the spinner tip rotation.
+  "spinnerTipsOverride": {
+    // Shows only your tips, hiding the built-in ones.
+    "excludeDefault": false,
+    // Your custom tips, as strings or tip objects.
+    "tips": []
+  },
+  // Customizes the verbs the spinner displays.
+  "spinnerVerbs": {
+    // Whether your verbs are added to the defaults ("append") or used alone ("replace").
+    "mode": "append",
+    // Your custom spinner verbs.
+    "verbs": []
+  },
+  // Underlines misspelled words in the prompt input as you type.
+  "spellcheck": {
+    // Turns spell checking of the prompt input on.
+    "enabled": false,
+    // Which spell checker to run ("auto" picks the first of aspell, hunspell or ispell on PATH).
+    "checker": "auto"
+  },
+  // Shows how long each assistant turn took after it finishes.
+  "showTurnDuration": true,
+  // Offers a "clear context" option in the plan-approval dialog.
+  "showClearContextOnPlanAccept": false,
+  // Emits terminal progress-bar sequences (OSC 9;4) during long operations.
+  "terminalProgressBarEnabled": true,
+  // Lets /rename update the terminal tab title.
+  "terminalTitleFromRename": true,
+  // Auto-scrolls the conversation view to the bottom (fullscreen mode only).
+  "autoScrollEnabled": true,
+  // Shows suggested prompts in the input box.
+  "promptSuggestionEnabled": true,
+  // Enables the :emoji: shortcode typeahead and inline replacement.
+  "emojiCompletionEnabled": true,
+  // Enables the todo / task tracking panel.
+  "todoFeatureEnabled": true,
+  // How model-drafted feedback is surfaced ("notify", "quiet" or "off").
+  "feedbackDrafts": "notify",
+
+  // ── Thinking, speed & context ─────────────────────────────────────────
+
+  // Enables thinking automatically on models that support it.
+  "alwaysThinkingEnabled": true,
+  // Turns on fast mode for faster output.
+  "fastMode": false,
+  // Makes fast mode reset to off at the start of every session.
+  "fastModePerSessionOptIn": false,
+  // Automatically compacts the conversation when the context fills.
+  "autoCompactEnabled": true,
+  // Compacts a long conversation while the session is idle or when resuming with an expired cache.
+  "idleCompaction": true,
+  // Waits for a usage limit to reset and then continues the task automatically.
+  "autoContinueAtUsageLimit": false,
+
+  // ── Memory & history ──────────────────────────────────────────────────
+
+  // Lets Claude read from and write to the auto-memory directory.
+  "autoMemoryEnabled": true,
+  // Snapshots files before edits so /rewind can restore them.
+  "fileCheckpointingEnabled": true,
+  // Days to keep chat transcripts on this computer before automatic cleanup.
+  "cleanupPeriodDays": 30,
+  // Retention ceiling in days for desktop-app session transcripts (0 means no ceiling).
+  "desktopSessionCleanupPeriodDays": 0,
+  // Glob patterns or absolute paths of CLAUDE.md files to skip loading.
+  "claudeMdExcludes": [],
+
+  // ── Git ───────────────────────────────────────────────────────────────
+
+  // Makes the @ file picker respect .gitignore files.
+  "respectGitignore": true,
+  // Includes the built-in commit and PR workflow instructions in the system prompt.
+  "includeGitInstructions": true,
+  // Customizes the attribution text added to commits and PRs.
+  "attribution": {
+    // Appends the claude.ai session link to commits and PRs made from web or Remote Control sessions.
+    "sessionUrl": true
+  },
+  // Git worktree configuration for --worktree, EnterWorktree and agent isolation.
+  "worktree": {
+    // Directories to symlink from the main repository into worktrees to save disk space.
+    "symlinkDirectories": [],
+    // Which ref new worktrees branch from ("fresh" is origin's default branch, "head" is your local HEAD).
+    "baseRef": "fresh",
+    // Whether background sessions must work in a worktree ("worktree") or may edit the checkout directly ("none").
+    "bgIsolation": "worktree"
+  },
+
+  // ── Shell & skills ────────────────────────────────────────────────────
+
+  // Shell used for input-box ! commands.
+  "defaultShell": "bash",
+  // Has Claude respond after an input-box ! command runs, rather than only adding its output to context.
+  "respondToBashCommands": true,
+  // How many characters of a command's output Claude receives inline before the rest is saved to a file.
+  "bashOutputMaxChars": 30000,
+  // Per-skill description character cap in the skill listing sent to Claude.
+  "skillListingMaxDescChars": 1536,
+  // Fraction of the context window reserved for the skill listing.
+  "skillListingBudgetFraction": 0.01,
+  // Per-skill listing overrides ("name-only", "user-invocable-only" or "off"), keyed by skill name.
+  "skillOverrides": {},
+  // Removes the skills and workflows that ship with Claude Code.
+  "disableBundledSkills": false,
+  // Stops skills and custom slash commands from running inline shell commands.
+  "disableSkillShellExecution": false,
+  // Syncs the skills you have enabled on claude.ai.
+  "syncClaudeAiSkills": true,
+  // Syncs the plugins you have enabled on claude.ai.
+  "syncClaudeAiPlugins": true,
+
+  // ── Permissions & sandbox ─────────────────────────────────────────────
+
+  // Tool usage permissions configuration.
+  "permissions": {
+    // Permission rules for operations that run without prompting.
+    "allow": [],
+    // Permission rules for operations that are always refused.
+    "deny": [],
+    // Permission rules for operations that always prompt for confirmation.
+    "ask": [],
+    // Permission mode a session starts in.
+    "defaultMode": "default",
+    // Extra directories included in the permission scope.
+    "additionalDirectories": [],
+    // Refuses file-tool reads outside the working directories in every permission mode.
+    "blockReadsOutsideWorkingDirectories": false,
+    // Refuses file-tool writes outside the working directories in every permission mode.
+    "blockWritesOutsideWorkingDirectories": false,
+    // Denies any tool call that would prompt instead of waiting for an answer.
+    "denyInsteadOfPrompting": false
+  },
+  // Makes plan mode use auto mode semantics when auto mode is available.
+  "useAutoModeDuringPlan": true,
+  // Customizes the auto mode classifier's prompt ("$defaults" keeps the built-in rules).
+  "autoMode": {
+    // Rules for actions the classifier should allow.
+    "allow": ["$defaults"],
+    // Rules for destructive or irreversible actions that user intent can clear.
+    "soft_deny": ["$defaults"],
+    // Rules for security boundaries that user intent cannot clear.
+    "hard_deny": ["$defaults"],
+    // Entries describing your environment to the classifier.
+    "environment": ["$defaults"],
+    // Routes every shell command through the classifier by suspending shell allow rules in auto mode.
+    "classifyAllShell": false
+  },
+  // Sandboxing of Bash commands.
+  "sandbox": {
+    // Runs Bash commands inside the sandbox.
+    "enabled": false,
+    // Exits at startup if the sandbox is enabled but cannot start.
+    "failIfUnavailable": false,
+    // Approves commands that will run inside the sandbox without a permission prompt.
+    "autoAllowBashIfSandboxed": false,
+    // Lets commands run outside the sandbox via the dangerouslyDisableSandbox parameter.
+    "allowUnsandboxedCommands": true,
+    // Command patterns that always run outside the sandbox.
+    "excludedCommands": [],
+    // Linux only: runs without a fresh /proc mount, for hosts like unprivileged Docker containers.
+    "enableWeakerNestedSandbox": false,
+    // macOS only: allows access to the trustd service so Go-based CLIs can verify TLS behind a custom proxy.
+    "enableWeakerNetworkIsolation": false,
+    // Network rules for sandboxed commands.
+    "network": {
+      // Domains sandboxed commands may reach without a prompt.
+      "allowedDomains": [],
+      // Domains that are always blocked, even if allowedDomains matches them.
+      "deniedDomains": [],
+      // Denies hosts not in allowedDomains outright instead of prompting.
+      "strictAllowlist": false,
+      // macOS only: Unix socket paths sandboxed commands may use.
+      "allowUnixSockets": [],
+      // Allows sandboxed commands to use any Unix socket.
+      "allowAllUnixSockets": false,
+      // macOS only: lets sandboxed commands bind to localhost ports.
+      "allowLocalBinding": false,
+      // macOS only: extra XPC/Mach service names sandboxed commands may look up.
+      "allowMachLookup": []
+    },
+    // Filesystem rules for sandboxed commands.
+    "filesystem": {
+      // Extra paths sandboxed commands may write to.
+      "allowWrite": [],
+      // Extra paths sandboxed commands may not write to.
+      "denyWrite": [],
+      // Extra paths sandboxed commands may not read.
+      "denyRead": [],
+      // Paths to re-allow reading inside denyRead regions.
+      "allowRead": []
+    },
+    // Protection of credentials from sandboxed commands.
+    "credentials": {
+      // Whether sandboxed commands are kept from reading known credential stores ("standard") or not ("none").
+      "preset": "standard",
+      // Allows masked credentials to be injected on the unverified plain-HTTP proxy path.
+      "allowPlaintextInject": false
+    }
+  },
+
+  // ── Environment, hooks, plugins & MCP ─────────────────────────────────
+
+  // Environment variables set for Claude Code sessions.
+  "env": {},
+  // Custom commands that run at points in Claude Code's lifecycle, such as before or after tool calls.
+  "hooks": {},
+  // Disables all hooks and the status line command.
+  "disableAllHooks": false,
+  // Plugins that are turned on, keyed as plugin@marketplace.
+  "enabledPlugins": {},
+  // Additional plugin marketplaces to make available.
+  "extraKnownMarketplaces": {},
+  // Per-plugin configuration, keyed as plugin@marketplace.
+  "pluginConfigs": {
+    "cc-plugin-agents-md@builtin": {
+      "options": { "instructionFiles": "claude-md-and-agents-md" }
+    }
+  },
+  // Automatically approves every MCP server a project's .mcp.json defines.
+  "enableAllProjectMcpServers": false,
+  // MCP servers from .mcp.json that you have approved.
+  "enabledMcpjsonServers": [],
+  // MCP servers from .mcp.json that you have rejected.
+  "disabledMcpjsonServers": [],
+  // Stops claude.ai cloud connectors from being fetched or connected.
+  "disableClaudeAiConnectors": false,
+  // Skips the WebFetch blocklist check, for networks with restrictive security policies.
+  "skipWebFetchPreflight": false,
+
+  // ── Updates, agents & voice ───────────────────────────────────────────
+
+  // Release channel that auto-updates follow.
+  "autoUpdatesChannel": "latest",
+  // How spawned teammates run ("auto", "tmux", "iterm2" or "in-process").
+  "teammateMode": "auto",
+  // Starts the Remote Control bridge automatically each session.
+  "remoteControlAtStartup": false,
+  // Disables Remote Control entirely.
+  "disableRemoteControl": false,
+  // Disables agent view and background sessions.
+  "disableAgentView": false,
+  // Disables the Workflows feature.
+  "disableWorkflows": false,
+  // Lets the "ultracode" keyword in a prompt opt that turn into the Workflow tool.
+  "workflowKeywordTriggerEnabled": true,
+  // Enables voice mode dictation.
+  "voiceEnabled": false,
+  // Voice mode settings.
+  "voice": {
+    // Turns voice dictation on.
+    "enabled": false,
+    // Whether you hold a key to talk ("hold") or tap to start and stop ("tap").
+    "mode": "hold"
+  }
+}

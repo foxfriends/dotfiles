@@ -76,10 +76,16 @@ else
     check syncat && dot_config syncat
 fi
 
+
 check waybar && dot_config waybar
 check alacritty && dot_config alacritty
 check tmux && ln -sf "$(pwd)/tmux/.tmux.conf" "$HOME/.tmux.conf"
 $lndir "$(pwd)/terminfo" "$HOME/.terminfo"
+
+if check claude; then
+    ln -sf "$(pwd)/claude/settings.json" "$HOME/.claude/settings.json"
+    ln -sf "$(pwd)/claude/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
+fi
 
 ln -sf "$(pwd)/git/.gitconfig" "$HOME/.gitconfig"
 ln -sf "$(pwd)/bash/.bashrc" "$HOME/.bashrc"
