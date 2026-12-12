@@ -15,7 +15,8 @@ cargo-binstall = "latest"
 "cargo:zoxide" = "latest"
 claude = { version = "latest", lazy = true, lazy_bins = ["claude"] }
 doctl = { version = "latest", lazy = true, lazy_bins = ["doctl"] }
-go = { version = "latest", lazy = true, lazy_bins = ["go"]  }
+go = { version = "latest", lazy = true, lazy_bins = ["go"] }
+ghcup = { version = "latest", lazy = true, lazy_bins = ["ghcup"] }
 "go:github.com/pdfrg/must/cmd/must" = { version = "0.4.0", lazy = true, lazy_bins = ["must"] }
 just = { version = "latest", lazy = true, lazy_bins = ["just"] }
 kubectl = { version = "latest", lazy = true, lazy_bins = ["kubectl"] }
