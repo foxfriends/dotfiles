@@ -5,9 +5,15 @@ cargo-binstall = "latest"
 "cargo:fd-find" = { version = "latest", lazy = true, lazy_bins = ["fd"] }
 "cargo:fend" = { version = "latest", lazy = true, lazy_bins = ["fend"] }
 "cargo:git-delta" = "latest"
-"cargo:https://github.com/foxfriends/trilogy" = { version = "branch:main", lazy = true, lazy_bins = ["trilogy"] }
-"cargo:https://github.com/ms-jpq/sad" = { version = "branch:senpai", lazy = true, lazy_bins = ["sad"] }
-"cargo:paper-terminal" = { version = "latest", lazy = true, lazy_bins = ["paper"] }
+"cargo:https://github.com/foxfriends/trilogy" = { version = "branch:main", lazy = true, lazy_bins = [
+  "trilogy",
+] }
+"cargo:https://github.com/ms-jpq/sad" = { version = "branch:senpai", lazy = true, lazy_bins = [
+  "sad",
+] }
+"cargo:paper-terminal" = { version = "latest", lazy = true, lazy_bins = [
+  "paper",
+] }
 "cargo:pastel" = "latest"
 "cargo:ripgrep" = "latest"
 "cargo:syncat" = { version = "latest", lazy = true, lazy_bins = ["syncat"] }
@@ -27,7 +33,9 @@ node = "latest"
 "npm:typescript" = { version = "latest", lazy = true, lazy_bins = ["tsc"] }
 opentofu = { version = "latest", lazy = true, lazy_bins = ["tofu"] }
 python = { version = "latest", lazy = true }
-rust = { version = "latest", profile = "default", components = ["rust-analyzer"] }
+rust = { version = "latest", profile = "default", components = [
+  "rust-analyzer",
+] }
 television = "latest"
 terraform = { version = "latest", lazy = true, lazy_bins = ["terraform"] }
 typst = { version = "latest", lazy = true, lazy_bins = ["typst"] }

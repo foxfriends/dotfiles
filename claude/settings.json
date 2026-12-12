@@ -1,0 +1,149 @@
+{
+  "respectGitignore": true,
+  "cleanupPeriodDays": 30,
+  "desktopSessionCleanupPeriodDays": 0,
+  "syncClaudeAiSkills": true,
+  "syncClaudeAiPlugins": true,
+  "skillListingMaxDescChars": 1536,
+  "skillListingBudgetFraction": 0.01,
+  "env": {},
+  "attribution": {
+    "sessionUrl": true
+  },
+  "includeGitInstructions": true,
+  "permissions": {
+    "allow": [],
+    "deny": [],
+    "ask": [],
+    "defaultMode": "auto",
+    "blockReadsOutsideWorkingDirectories": false,
+    "blockWritesOutsideWorkingDirectories": false,
+    "denyInsteadOfPrompting": false,
+    "additionalDirectories": []
+  },
+  "model": "fable",
+  "enableAllProjectMcpServers": false,
+  "enabledMcpjsonServers": [],
+  "disabledMcpjsonServers": [],
+  "disableClaudeAiConnectors": false,
+  "skillOverrides": {},
+  "disableBundledSkills": false,
+  "hooks": {},
+  "worktree": {
+    "symlinkDirectories": [],
+    "baseRef": "fresh",
+    "bgIsolation": "worktree"
+  },
+  "disableAllHooks": false,
+  "disableAgentView": false,
+  "disableRemoteControl": false,
+  "disableWorkflows": false,
+  "workflowKeywordTriggerEnabled": true,
+  "disableSkillShellExecution": false,
+  "defaultShell": "bash",
+  "bashOutputMaxChars": 30000,
+  "respondToBashCommands": true,
+  "enabledPlugins": {},
+  "extraKnownMarketplaces": {},
+  "outputStyle": "default",
+  "viewMode": "default",
+  "skipWebFetchPreflight": false,
+  "sandbox": {
+    "enabled": false,
+    "failIfUnavailable": false,
+    "autoAllowBashIfSandboxed": false,
+    "allowUnsandboxedCommands": true,
+    "network": {
+      "allowedDomains": [],
+      "deniedDomains": [],
+      "strictAllowlist": false,
+      "allowUnixSockets": [],
+      "allowAllUnixSockets": false,
+      "allowLocalBinding": false,
+      "allowMachLookup": []
+    },
+    "filesystem": {
+      "allowWrite": [],
+      "denyWrite": [],
+      "denyRead": [],
+      "allowRead": []
+    },
+    "credentials": {
+      "preset": "standard",
+      "allowPlaintextInject": false
+    },
+    "enableWeakerNestedSandbox": false,
+    "enableWeakerNetworkIsolation": false,
+    "excludedCommands": []
+  },
+  "feedbackDrafts": "notify",
+  "spinnerTipsEnabled": true,
+  "spinnerVerbs": {
+    "mode": "append",
+    "verbs": []
+  },
+  "spinnerTipsOverride": {
+    "excludeDefault": false,
+    "tips": []
+  },
+  "syntaxHighlightingDisabled": false,
+  "spellcheck": {
+    "enabled": false,
+    "checker": "auto"
+  },
+  "terminalTitleFromRename": true,
+  "alwaysThinkingEnabled": true,
+  "fastMode": false,
+  "fastModePerSessionOptIn": false,
+  "promptSuggestionEnabled": true,
+  "emojiCompletionEnabled": true,
+  "showClearContextOnPlanAccept": false,
+  "pluginConfigs": {
+    "cc-plugin-agents-md@builtin": {
+      "options": {
+        "instructionFiles": "claude-md-and-agents-md"
+      }
+    }
+  },
+  "autoUpdatesChannel": "latest",
+  "voice": {
+    "enabled": false,
+    "mode": "hold"
+  },
+  "prefersReducedMotion": false,
+  "timeFormat": "auto",
+  "autoMemoryEnabled": true,
+  "claudeMdExcludes": [],
+  "theme": "dark",
+  "editorMode": "normal",
+  "verbose": false,
+  "preferredNotifChannel": "auto",
+  "autoCompactEnabled": true,
+  "idleCompaction": true,
+  "autoContinueAtUsageLimit": false,
+  "autoScrollEnabled": true,
+  "fileCheckpointingEnabled": true,
+  "showTurnDuration": true,
+  "terminalProgressBarEnabled": true,
+  "todoFeatureEnabled": true,
+  "teammateMode": "auto",
+  "remoteControlAtStartup": false,
+  "useAutoModeDuringPlan": true,
+  "autoMode": {
+    "allow": [
+      "$defaults"
+    ],
+    "soft_deny": [
+      "$defaults"
+    ],
+    "hard_deny": [
+      "$defaults"
+    ],
+    "environment": [
+      "$defaults"
+    ],
+    "classifyAllShell": false
+  },
+  "voiceEnabled": false,
+  "axScreenReader": false
+}
