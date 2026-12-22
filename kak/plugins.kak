@@ -100,7 +100,15 @@ bundle kakoune-lsp 'git clone -b v22.0.0 https://github.com/kakoune-lsp/kakoune-
         }
     }
 
-    hook global WinSetOption filetype=(astro|rust|haskell|literate-haskell|javascript|typescript|html|css|svelte|python|solidity|elixir|hcl|terraform|go|gleam|csharp) %{
+    hook -group lsp-filetype-python global BufSetOption filetype=misefile %{
+        set-option buffer lsp_servers %{
+            [mise]
+            root_globs = ["mise.toml"]
+            args = ["lsp"]
+        }
+    }
+
+    hook global WinSetOption filetype=(astro|rust|haskell|literate-haskell|javascript|typescript|html|css|svelte|python|solidity|elixir|hcl|terraform|go|gleam|csharp|misefile) %{
         set-option window lsp_auto_highlight_references true
         set-option window lsp_hover_anchor false
         # lsp-auto-hover-enable

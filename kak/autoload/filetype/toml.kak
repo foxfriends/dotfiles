@@ -8,10 +8,14 @@ hook global BufCreate .*\.(toml) %{
     set-option buffer filetype toml
 }
 
+hook global BufCreate .*\bmise\.(toml) %{
+    set-option buffer filetype misefile
+}
+
 # Initialization
 # ‾‾‾‾‾‾‾‾‾‾‾‾‾‾
 
-hook global WinSetOption filetype=toml %{
+hook global WinSetOption filetype=(toml|misefile) %{
     require-module toml
 
     hook window ModeChange pop:insert:.* -group toml-trim-indent toml-trim-indent
@@ -20,7 +24,7 @@ hook global WinSetOption filetype=toml %{
     hook -once -always window WinSetOption filetype=.* %{ remove-hooks window toml-.+ }
 }
 
-hook -group toml-highlight global WinSetOption filetype=toml %{
+hook -group toml-highlight global WinSetOption filetype=(toml|misefile) %{
     add-highlighter window/toml ref toml
     hook -once -always window WinSetOption filetype=.* %{ remove-highlighter window/toml }
 }
