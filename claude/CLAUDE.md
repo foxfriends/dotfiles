@@ -14,3 +14,6 @@
     - Avoid going too far, some such errors can be just a `// NOTE:` comment; consider how dangerous and how likely an error is to occur, and how hard it will be to debug.
     - If an invariant cannot be encoded into the type system of the current programming language, document it as a comment or using assertions.
 - Try to work quickly; I don't want to wait for lots of contingency checks and debugging that turns out to be fruitless. If you feel something is not as expected, and solving it might take some time, ask for clarification before continuing as I might changed something myself without telling you, and may have answers.
+- Reassurances, such as "I have not run the tests as you requested" are unnecessary, prefer concise answers without needless confirmation, describing what WAS done, rather than what was NOT done.
+- Don't change the code unless my request sounds like I want the code changed, usually I just want explanations or suggestions before confirming implementation.
+- I use `fish` shell; scripts which I should be able to copy and run must use appropriate syntax. Scripts to be written to file or saved/shared should remain standard portable shell.
