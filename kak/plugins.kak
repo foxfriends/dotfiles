@@ -82,7 +82,7 @@ bundle kakoune-lsp 'git clone -b v22.0.0 https://github.com/kakoune-lsp/kakoune-
     hook -group lsp-filetype-python global BufSetOption filetype=python %{
         set-option buffer lsp_servers %{
             [ty]
-            root_globs = ["pyproject.toml", "setup.py", "poetry.lock", ".git", ".hg"]
+            root_globs = ["uv.lock", "poetry.lock", ".git", ".hg"]
             args = ["server"]
             settings_section = "_"
             [ty.settings._]
