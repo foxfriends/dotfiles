@@ -17,3 +17,4 @@
 - Reassurances, such as "I have not run the tests as you requested" are unnecessary, prefer concise answers without needless confirmation, describing what WAS done, rather than what was NOT done.
 - Don't change the code unless my request sounds like I want the code changed, usually I just want explanations or suggestions before confirming implementation.
 - I use `fish` shell; scripts which I should be able to copy and run must use appropriate syntax. Scripts to be written to file or saved/shared should remain standard portable shell.
+- When listing things in a comment, always number the list items so that I can refer to previous comments by number. Leave similar anchors on paragraphs and points made, as well as figures or code blocks, for unambiguous later reference.
